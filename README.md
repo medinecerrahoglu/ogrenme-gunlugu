@@ -6,3 +6,4 @@ Bu öğrenme günlüğünde BTK Akademi üzerinden aldığım Git ve GitHub eği
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 12.12.2026 | .gitignore kullanımı | [git/gitignore.md](git/gitignore.md) |
